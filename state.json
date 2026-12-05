@@ -1,7 +1,7 @@
 {
  "_rot": {
   "dia": "2026-12-05",
-  "n": 11
+  "n": 12
  },
  "cls-1cduKNIguiS_5Mp3Rlp2XVX3cAnTpwL9c-2026-12-02T10:09:47.423Z": {
   "tipo": "grade",
@@ -565,6 +565,9 @@
   "dia": "2026-12-05"
  },
  "grade-2026-12-05-1b-EzdzR1G-JlQOUcp2vd6tBhxELfVLMq-2026-12-04T19:44:38.299Z": {
+  "dia": "2026-12-05"
+ },
+ "torneio-2026-12-05-1twOQaQf6LtXd7A0ZiIfyMQ7RYMNBy9pT": {
   "dia": "2026-12-05"
  }
 }
