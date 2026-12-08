@@ -1,7 +1,7 @@
 {
  "_rot": {
-  "dia": "2026-12-07",
-  "n": 14
+  "dia": "2026-12-08",
+  "n": 15
  },
  "cls-1BVyix5Km_VQ-3V1uEisbydPx_2viuvwn-2026-12-04T13:35:10.725Z": {
   "tipo": "sat",
@@ -409,5 +409,133 @@
  },
  "grade-2026-12-07-1sv-g1SZTWKXARY3Jc6qib40v4ugbYJ2H-2026-12-07T11:04:22.088Z": {
   "dia": "2026-12-07"
+ },
+ "ocr-falha-2026-12-081aXxk7kSrewCDF9grnAmVmK_uBP9ENNFr": {
+  "dia": "2026-12-08"
+ },
+ "cls-1aXxk7kSrewCDF9grnAmVmK_uBP9ENNFr-2026-12-08T11:24:03.958Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "cls-1IZviEob1lBVh2ibKJIsYmYp0t-PNqM4x-2026-12-08T11:24:36.773Z": {
+  "tipo": "sat",
+  "dh": [
+   8,
+   2,
+   14,
+   30
+  ],
+  "nome": "SD LELLLE 90 CLASSIC",
+  "dia": "2026-12-08"
+ },
+ "cls-1wQvhRZgbNItnukv_sf1pflYSeXf0gveB-2026-12-08T11:25:02.258Z": {
+  "tipo": "torneio",
+  "dh": [
+   8,
+   2,
+   15,
+   5
+  ],
+  "nome": "1HE SIAKIF IPKO",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-081oGzj6B_gh-kAFnZZPJDGwIRkaT0_ZRlg": {
+  "dia": "2026-12-08"
+ },
+ "cls-1oGzj6B_gh-kAFnZZPJDGwIRkaT0_ZRlg-2026-12-08T11:25:40.689Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "cls-1W0wqZONtwmrkXUr4EoF0NI3HW175QEk3-2026-12-08T11:26:27.243Z": {
+  "tipo": "sat",
+  "dh": [
+   8,
+   2,
+   17,
+   5
+  ],
+  "nome": "SD LEIILE MINI HIGH ROLLER",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-081iiv29OlBSzBBmTrSZbbQsU024E5H__gu": {
+  "dia": "2026-12-08"
+ },
+ "cls-1iiv29OlBSzBBmTrSZbbQsU024E5H__gu-2026-12-08T11:27:09.118Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-081HRHEsLORfmAA_aBRp7JWo2hQ7oJYRDb9": {
+  "dia": "2026-12-08"
+ },
+ "cls-1HRHEsLORfmAA_aBRp7JWo2hQ7oJYRDb9-2026-12-08T11:27:31.038Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-0813fszoYS3cBPCrAkcUkHN3XeeG8bzSKEX": {
+  "dia": "2026-12-08"
+ },
+ "cls-13fszoYS3cBPCrAkcUkHN3XeeG8bzSKEX-2026-12-08T11:27:52.142Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-081cNYQGAQyndsaVJKrmK7mBAQ7s30OPqGm": {
+  "dia": "2026-12-08"
+ },
+ "cls-1cNYQGAQyndsaVJKrmK7mBAQ7s30OPqGm-2026-12-08T11:28:25.220Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "cls-1SExKaXqaKIOKmciQAWSIt4y4xvl18RDG-2026-12-08T12:34:45.655Z": {
+  "tipo": "torneio",
+  "dh": [
+   8,
+   12,
+   20,
+   5
+  ],
+  "nome": "LIGHT PKOI",
+  "dia": "2026-12-08"
+ },
+ "ocr-falha-2026-12-0815_JbSENncgIz1spxuYUyV6IT-zRxjTYD": {
+  "dia": "2026-12-08"
+ },
+ "cls-15_JbSENncgIz1spxuYUyV6IT-zRxjTYD-2026-12-08T12:34:45.664Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-08"
+ },
+ "cls-1tQhAcz8ZSLFu88CHEppOB4PK38rAd9cP-2026-12-08T12:34:45.710Z": {
+  "tipo": "sat",
+  "dh": [
+   8,
+   2,
+   17,
+   5
+  ],
+  "nome": "SD LEIILE IIGH ROLLER LIGH",
+  "dia": "2026-12-08"
+ },
+ "cls-1q5aGsOeSgCgWt6HVAy-_YuJkZ77oZaXT-2026-12-08T12:34:54.081Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-08"
+ },
+ "grade-2026-12-08-1q5aGsOeSgCgWt6HVAy-_YuJkZ77oZaXT-2026-12-08T12:34:54.081Z": {
+  "dia": "2026-12-08"
  }
 }
