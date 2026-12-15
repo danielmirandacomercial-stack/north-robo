@@ -1,125 +1,7 @@
 {
  "_rot": {
-  "dia": "2026-12-14",
-  "n": 21
- },
- "cls-1lekUlTQ6Xma_R--AwvmRPguhhTTq9Qxr-2026-12-11T11:02:59.685Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": null,
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111PuVyXfCwGfzYJKX7W8hZKD_aLY0sqCbW": {
-  "dia": "2026-12-11"
- },
- "cls-1PuVyXfCwGfzYJKX7W8hZKD_aLY0sqCbW-2026-12-11T11:06:12.410Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-1119QHle-L5ucOiC8T6Aumh9TQejasEztAZ": {
-  "dia": "2026-12-11"
- },
- "cls-19QHle-L5ucOiC8T6Aumh9TQejasEztAZ-2026-12-11T11:06:32.285Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111wpt5ULBoebvPGjavozo472jVDRU6FyYt": {
-  "dia": "2026-12-11"
- },
- "cls-1wpt5ULBoebvPGjavozo472jVDRU6FyYt-2026-12-11T11:06:59.809Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111OGkJwiUm9gYhYhlJOvngctcLNIwurJ65": {
-  "dia": "2026-12-11"
- },
- "cls-1OGkJwiUm9gYhYhlJOvngctcLNIwurJ65-2026-12-11T11:07:17.451Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-1111U_OoDVbX-r_JMG7c56XH45N_ukmxExr": {
-  "dia": "2026-12-11"
- },
- "cls-11U_OoDVbX-r_JMG7c56XH45N_ukmxExr-2026-12-11T11:10:45.288Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111MD4V5XqBwdDEwxbPdiU6LJjVDzdM0MUS": {
-  "dia": "2026-12-11"
- },
- "cls-1MD4V5XqBwdDEwxbPdiU6LJjVDzdM0MUS-2026-12-11T11:12:23.072Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111hlyLseB2KuVWcxJgzsVonqAoFySfuwy5": {
-  "dia": "2026-12-11"
- },
- "cls-1hlyLseB2KuVWcxJgzsVonqAoFySfuwy5-2026-12-11T11:13:11.728Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111Bw6Y1EQ3N9xbAsWCZEnZIak4Z5K__M6-": {
-  "dia": "2026-12-11"
- },
- "cls-1Bw6Y1EQ3N9xbAsWCZEnZIak4Z5K__M6--2026-12-11T11:13:44.275Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111h-4VfskTgwKiSGhLQUaEu_Seu3UYQbUi": {
-  "dia": "2026-12-11"
- },
- "cls-1h-4VfskTgwKiSGhLQUaEu_Seu3UYQbUi-2026-12-11T11:14:28.850Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111M7HB7NLxr8DP0MIN4p2_H7PYZQvVZp8F": {
-  "dia": "2026-12-11"
- },
- "cls-1M7HB7NLxr8DP0MIN4p2_H7PYZQvVZp8F-2026-12-11T11:14:51.947Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-111mkAd8kNowAvdMQvfAH0bMIxSJ63xQ8Aj": {
-  "dia": "2026-12-11"
- },
- "cls-1mkAd8kNowAvdMQvfAH0bMIxSJ63xQ8Aj-2026-12-11T11:15:16.266Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "ocr-falha-2026-12-11185_66VLb9fHjLln-ylf_dNCux3YuKo10": {
-  "dia": "2026-12-11"
- },
- "cls-185_66VLb9fHjLln-ylf_dNCux3YuKo10-2026-12-11T11:15:41.274Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-11"
- },
- "grade-2026-12-11-1lekUlTQ6Xma_R--AwvmRPguhhTTq9Qxr-2026-12-11T11:02:59.685Z": {
-  "dia": "2026-12-11"
+  "dia": "2026-12-15",
+  "n": 23
  },
  "cls-1e5kQHFZTFnGZKbxis5Wsh3bTUBVFoMME-2026-12-11T19:23:25.401Z": {
   "tipo": "sat",
@@ -541,5 +423,135 @@
  },
  "grade-2026-12-14-1l04esuKlYlJBcMbVxPKMNvcdvDZQ9Ucs-2026-12-14T10:59:31.734Z": {
   "dia": "2026-12-14"
+ },
+ "ocr-falha-2026-12-151itVs-IFrpuby991n7FdXQ0cq9h3Wvy8v": {
+  "dia": "2026-12-15"
+ },
+ "cls-1itVs-IFrpuby991n7FdXQ0cq9h3Wvy8v-2026-12-15T11:02:56.563Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151rp5_QU9U64ggx0LbQLoZ4dj4JsGO2POf": {
+  "dia": "2026-12-15"
+ },
+ "cls-1rp5_QU9U64ggx0LbQLoZ4dj4JsGO2POf-2026-12-15T11:03:15.028Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151anUuKOX3-hRis_K5GtOHvj86fx5BnZ2m": {
+  "dia": "2026-12-15"
+ },
+ "cls-1anUuKOX3-hRis_K5GtOHvj86fx5BnZ2m-2026-12-15T11:03:34.308Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151h5vBU4mGNnK4WSnf9ebOHThrrkTPBvnT": {
+  "dia": "2026-12-15"
+ },
+ "cls-1h5vBU4mGNnK4WSnf9ebOHThrrkTPBvnT-2026-12-15T11:04:16.347Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151hyjGRIZjT7oj1NUUVZK763hYbYLganBG": {
+  "dia": "2026-12-15"
+ },
+ "cls-1hyjGRIZjT7oj1NUUVZK763hYbYLganBG-2026-12-15T11:04:50.928Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151W-YX5SaepfOfbLa3O_zmKWgKewaGAOhG": {
+  "dia": "2026-12-15"
+ },
+ "cls-1W-YX5SaepfOfbLa3O_zmKWgKewaGAOhG-2026-12-15T11:05:06.335Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151lE5OCGhj_9r-Xs8eXx-HLgAZDKiG22Er": {
+  "dia": "2026-12-15"
+ },
+ "cls-1lE5OCGhj_9r-Xs8eXx-HLgAZDKiG22Er-2026-12-15T11:05:41.139Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151k7S8OreXui_stMmgMiCFLUQaMbSn1aN_": {
+  "dia": "2026-12-15"
+ },
+ "cls-1k7S8OreXui_stMmgMiCFLUQaMbSn1aN_-2026-12-15T11:06:26.542Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "cls-1zFeyyh3C6BQRmkCP6_aj5bQPb6AC06jJ-2026-12-15T11:10:55.202Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-15"
+ },
+ "cls-1x8E9KvImtQ3FDpL5UwfdV7KCIKE15nn6-2026-12-15T11:11:12.697Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-15"
+ },
+ "cls-1KWRtbMCVYxPWhMDjoY0TrjVMtrQx_gGu-2026-12-15T11:11:36.771Z": {
+  "tipo": "torneio",
+  "dh": [
+   15,
+   2,
+   20,
+   5
+  ],
+  "nome": "LIGHT PKO",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-1511S_VRJq76etP0L0xcvaYh9j9rp50CZCt": {
+  "dia": "2026-12-15"
+ },
+ "cls-11S_VRJq76etP0L0xcvaYh9j9rp50CZCt-2026-12-15T11:13:01.132Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151o9OZ3tc9QbX42qwuTfAZNgCyglsSPv88": {
+  "dia": "2026-12-15"
+ },
+ "cls-1o9OZ3tc9QbX42qwuTfAZNgCyglsSPv88-2026-12-15T11:13:34.395Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "ocr-falha-2026-12-151wRo5mZd_1JA7jY-1mzYQYgsGCAfrYfo7": {
+  "dia": "2026-12-15"
+ },
+ "cls-1wRo5mZd_1JA7jY-1mzYQYgsGCAfrYfo7-2026-12-15T11:14:15.443Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-15"
+ },
+ "grade-2026-12-15-1zFeyyh3C6BQRmkCP6_aj5bQPb6AC06jJ-2026-12-15T11:10:55.202Z": {
+  "dia": "2026-12-15"
+ },
+ "grade-2026-12-15-1x8E9KvImtQ3FDpL5UwfdV7KCIKE15nn6-2026-12-15T11:11:12.697Z": {
+  "dia": "2026-12-15"
  }
 }
