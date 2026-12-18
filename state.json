@@ -3,148 +3,6 @@
   "dia": "2026-12-17",
   "n": 26
  },
- "cls-1sjHo77Ij-4tqvw3NVE5wb1nHOpYWXSD1-2026-12-14T10:59:17.184Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": 0,
-  "dia": "2026-12-14"
- },
- "cls-1l04esuKlYlJBcMbVxPKMNvcdvDZQ9Ucs-2026-12-14T10:59:31.734Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": 0,
-  "dia": "2026-12-14"
- },
- "cls-1QcTInLA-Yw728dQI5_i3dLOCKgHbsrLf-2026-12-14T11:00:02.086Z": {
-  "tipo": "sat",
-  "dh": [
-   4,
-   12,
-   12,
-   30
-  ],
-  "nome": "SD LELLLE THE SIART",
-  "dia": "2026-12-14"
- },
- "ocr-falha-2026-12-141-y5YpTQVuzHgv1TQ-gYHRsXQOYyqM41D": {
-  "dia": "2026-12-14"
- },
- "cls-1-y5YpTQVuzHgv1TQ-gYHRsXQOYyqM41D-2026-12-14T11:02:04.887Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "ocr-falha-2026-12-141iseME75VgK3U0CnpeBkIOdv59tvfCiMP": {
-  "dia": "2026-12-14"
- },
- "cls-1iseME75VgK3U0CnpeBkIOdv59tvfCiMP-2026-12-14T11:02:23.753Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "ocr-falha-2026-12-141t1Yu04YsqSUxCys1FnVSrV1fetFprqVc": {
-  "dia": "2026-12-14"
- },
- "cls-1t1Yu04YsqSUxCys1FnVSrV1fetFprqVc-2026-12-14T11:02:50.533Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "cls-1ySFVMc4yG0_Ay3-3DYwmc9w2b_dCInIw-2026-12-14T11:04:14.507Z": {
-  "tipo": "sat",
-  "dh": [
-   14,
-   12,
-   18,
-   5
-  ],
-  "nome": "SD LELLLE THE LOW",
-  "dia": "2026-12-14"
- },
- "cls-1d97YmdbyOfBSK8gHFZaNU6mG9CGDNVY9-2026-12-14T11:04:45.651Z": {
-  "tipo": "torneio",
-  "dh": [
-   14,
-   12,
-   15,
-   5
-  ],
-  "nome": "1HE SIAKIF IPKO",
-  "dia": "2026-12-14"
- },
- "cls-1FL-_h6RfmqXFi3BIqSFYRFMyJ4-OAxc5-2026-12-14T11:05:18.453Z": {
-  "tipo": "torneio",
-  "dh": [
-   14,
-   12,
-   19,
-   0
-  ],
-  "nome": "THE NIGH I IPKO",
-  "dia": "2026-12-14"
- },
- "cls-10CcM3AH5gk19ieEm3gYJZuajMzlzwmnp-2026-12-14T11:05:36.706Z": {
-  "tipo": "torneio",
-  "dh": [
-   14,
-   12,
-   20,
-   0
-  ],
-  "nome": "IVIINI HIGH KOLLEK IPKO",
-  "dia": "2026-12-14"
- },
- "cls-1HHKbpPsaDtKlzot8-gB_OPjwfBzFfHU4-2026-12-14T11:05:53.746Z": {
-  "tipo": "torneio",
-  "dh": [
-   14,
-   12,
-   20,
-   0
-  ],
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "cls-1oj3OeKfL5ixNUXcSogf_5Abv4quAjkCe-2026-12-14T11:06:13.973Z": {
-  "tipo": "torneio",
-  "dh": [
-   14,
-   12,
-   21,
-   5
-  ],
-  "nome": "HE LUVVW PKO",
-  "dia": "2026-12-14"
- },
- "ocr-falha-2026-12-141FAl0f1WX83pYsjrmWtgstbxv8Ts5KpZf": {
-  "dia": "2026-12-14"
- },
- "cls-1FAl0f1WX83pYsjrmWtgstbxv8Ts5KpZf-2026-12-14T11:07:53.433Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "ocr-falha-2026-12-141hsFjELChCwLNEifsAgpGWYwrIzZFxC8F": {
-  "dia": "2026-12-14"
- },
- "cls-1hsFjELChCwLNEifsAgpGWYwrIzZFxC8F-2026-12-14T11:08:45.685Z": {
-  "tipo": "outro",
-  "dh": null,
-  "nome": "",
-  "dia": "2026-12-14"
- },
- "grade-2026-12-14-1sjHo77Ij-4tqvw3NVE5wb1nHOpYWXSD1-2026-12-14T10:59:17.184Z": {
-  "dia": "2026-12-14"
- },
- "grade-2026-12-14-1l04esuKlYlJBcMbVxPKMNvcdvDZQ9Ucs-2026-12-14T10:59:31.734Z": {
-  "dia": "2026-12-14"
- },
  "ocr-falha-2026-12-151itVs-IFrpuby991n7FdXQ0cq9h3Wvy8v": {
   "dia": "2026-12-15"
  },
@@ -571,5 +429,139 @@
  },
  "torneio-2026-12-17-1scSBNvlE1moZ34QzyCVbX2cy_0ZLFJ-r": {
   "dia": "2026-12-17"
+ },
+ "cls-14PRzY1OEUfVUSRu0h41EUS2JKJdJzoUh-2026-12-15T11:55:53.313Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-18"
+ },
+ "cls-1JmPK_dIfPIFRJSAKGLLsyUXq9KmTHP0W-2026-12-15T11:56:21.982Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-18"
+ },
+ "cls-1CevcdF25O1auX10Dk7N_FlzSVv5DgqoM-2026-12-15T11:56:42.802Z": {
+  "tipo": "sat",
+  "dh": [
+   8,
+   12,
+   12,
+   30
+  ],
+  "nome": "SD LELLLE THE START",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181lov42WsmrVwjCOZ-xKlzqe5e7H6_d5Zt": {
+  "dia": "2026-12-18"
+ },
+ "cls-1lov42WsmrVwjCOZ-xKlzqe5e7H6_d5Zt-2026-12-15T11:56:58.393Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181NS7HLBgsSWSZl0Y3vggLQfLpTZqbQWNH": {
+  "dia": "2026-12-18"
+ },
+ "cls-1NS7HLBgsSWSZl0Y3vggLQfLpTZqbQWNH-2026-12-15T11:57:14.190Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
+ },
+ "cls-1NzEBKoUarSmg4Z53OJVm2L8mh2Orwp4c-2026-12-15T11:57:30.779Z": {
+  "tipo": "sat",
+  "dh": [
+   8,
+   12,
+   16,
+   30
+  ],
+  "nome": "SD LELILE THE NIGHT",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181THzv7Twb_sB13sDRuo3vjYJ40w6hV0Qu": {
+  "dia": "2026-12-18"
+ },
+ "cls-1THzv7Twb_sB13sDRuo3vjYJ40w6hV0Qu-2026-12-15T11:57:45.782Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181FEP_9SFQFNSBR9T-zLBRJy1B6ml2wV8r": {
+  "dia": "2026-12-18"
+ },
+ "cls-1FEP_9SFQFNSBR9T-zLBRJy1B6ml2wV8r-2026-12-15T11:58:22.902Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
+ },
+ "cls-1roKur4zLSgM9iOTF4kqFzkK4uEeA07bq-2026-12-15T11:59:37.493Z": {
+  "tipo": "sat",
+  "dh": [
+   18,
+   12,
+   18,
+   5
+  ],
+  "nome": "SD LELLLE THE LOW",
+  "dia": "2026-12-18"
+ },
+ "cls-1apUUtVlYLwnggf4qWOPxra78ho8RiL4v-2026-12-15T11:59:53.168Z": {
+  "tipo": "torneio",
+  "dh": [
+   18,
+   12,
+   19,
+   0
+  ],
+  "nome": "THE NIGH I IPKO",
+  "dia": "2026-12-18"
+ },
+ "cls-1V-9TI4F893R87nDU5D52TImqokMaLkT_-2026-12-15T12:00:11.030Z": {
+  "tipo": "torneio",
+  "dh": [
+   8,
+   12,
+   20,
+   5
+  ],
+  "nome": "IVIINI HIGH KOLLEK IPKO",
+  "dia": "2026-12-18"
+ },
+ "cls-1F11iRm-liDTxzaRATpWH4Xg7XVmc3aML-2026-12-15T12:00:25.673Z": {
+  "tipo": "torneio",
+  "dh": [
+   18,
+   2,
+   20,
+   5
+  ],
+  "nome": "LIGHT PKO",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181O7OHNVJIEtOtzqS9CMcMgzakEEgF3HZm": {
+  "dia": "2026-12-18"
+ },
+ "cls-1O7OHNVJIEtOtzqS9CMcMgzakEEgF3HZm-2026-12-15T12:00:40.203Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
+ },
+ "ocr-falha-2026-12-181NjyuO5S_5z5d4X0sujG0b1KvqKulXNTK": {
+  "dia": "2026-12-18"
+ },
+ "cls-1NjyuO5S_5z5d4X0sujG0b1KvqKulXNTK-2026-12-15T12:03:29.304Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-18"
  }
 }
