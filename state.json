@@ -1,7 +1,7 @@
 {
  "_rot": {
-  "dia": "2026-12-22",
-  "n": 32
+  "dia": "2026-12-23",
+  "n": 33
  },
  "grade-atrasada-2026-12-20": {
   "dia": "2026-12-20"
@@ -433,6 +433,12 @@
   "tipo": "outro",
   "dh": null,
   "nome": "",
+  "dia": "2026-12-23"
+ },
+ "grade-atrasada-2026-12-23": {
+  "dia": "2026-12-23"
+ },
+ "torneio-2026-12-23-1vosznk5fdRT36gC-wL4fvyaxCMrwlU0Y": {
   "dia": "2026-12-23"
  }
 }
