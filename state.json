@@ -3,9 +3,6 @@
   "dia": "2026-12-22",
   "n": 32
  },
- "grade-atrasada-2026-12-19": {
-  "dia": "2026-12-19"
- },
  "grade-atrasada-2026-12-20": {
   "dia": "2026-12-20"
  },
@@ -303,5 +300,139 @@
  },
  "torneio-2026-12-22-1tqC7_SDiJDxCDlDJtIkM-HZ_muDnkxnc": {
   "dia": "2026-12-22"
+ },
+ "cls-15G5olE32trkssilbJtLIwUHznBL001W6-2026-12-21T18:01:42.372Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-23"
+ },
+ "cls-1TJcna7HXyjdMKepIsQGTAyTWjIzHghTb-2026-12-21T18:01:55.841Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-231lISgcyWrwyPA1TW4eo8WG0HDjxmnERnL": {
+  "dia": "2026-12-23"
+ },
+ "cls-1lISgcyWrwyPA1TW4eo8WG0HDjxmnERnL-2026-12-21T18:02:26.531Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-231BtlqfC6m9rHor_JhMTymH2Zcp32tjg2A": {
+  "dia": "2026-12-23"
+ },
+ "cls-1BtlqfC6m9rHor_JhMTymH2Zcp32tjg2A-2026-12-21T18:02:45.138Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-231ludPaG-ekDsJc0dZEf0U29OxlwXuGuiR": {
+  "dia": "2026-12-23"
+ },
+ "cls-1ludPaG-ekDsJc0dZEf0U29OxlwXuGuiR-2026-12-21T18:03:03.640Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
+ },
+ "cls-1Hu1-Uvo2WcixlwYvxC2xNFfsbPvfnDUw-2026-12-21T18:03:28.416Z": {
+  "tipo": "sat",
+  "dh": [
+   23,
+   2,
+   16,
+   30
+  ],
+  "nome": "SD LELILE THE NIGHT",
+  "dia": "2026-12-23"
+ },
+ "cls-1vosznk5fdRT36gC-wL4fvyaxCMrwlU0Y-2026-12-21T18:03:44.808Z": {
+  "tipo": "torneio",
+  "dh": [
+   23,
+   12,
+   17,
+   0
+  ],
+  "nome": "CLASSI",
+  "dia": "2026-12-23"
+ },
+ "cls-1w_U6mFttafI0k0kkLMdPFjTxAQ3Gy2nO-2026-12-21T18:04:03.621Z": {
+  "tipo": "sat",
+  "dh": [
+   23,
+   12,
+   17,
+   5
+  ],
+  "nome": "SD LELILE IIGH ROLLER LIGH",
+  "dia": "2026-12-23"
+ },
+ "cls-1GKKwqxsKD0impx5vLg0CkC1ffG7nxX4x-2026-12-21T18:04:33.745Z": {
+  "tipo": "sat",
+  "dh": [
+   23,
+   12,
+   17,
+   5
+  ],
+  "nome": "SD LELILE MINI HIGH ROLLER",
+  "dia": "2026-12-23"
+ },
+ "cls-1zD9SHY1cubuteAIS3fE8cCrrdKllLvik-2026-12-21T18:04:52.358Z": {
+  "tipo": "sat",
+  "dh": [
+   23,
+   2,
+   18,
+   5
+  ],
+  "nome": "SD LELLLE THE LOW",
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-231FFbYcFvHlWf2sPLXmQyMXsA0jJX0Gp9f": {
+  "dia": "2026-12-23"
+ },
+ "cls-1FFbYcFvHlWf2sPLXmQyMXsA0jJX0Gp9f-2026-12-21T18:05:34.869Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
+ },
+ "cls-1RVSEWVThWg8bgmYExGgY5gutBwwj9xtQ-2026-12-21T18:06:02.798Z": {
+  "tipo": "torneio",
+  "dh": [
+   23,
+   12,
+   20,
+   5
+  ],
+  "nome": "IVIINI HIGH KOLLEK IPKO",
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-23110UL7ZLW-PNd3mNEAMiCM1Su1Y6Ebg-p": {
+  "dia": "2026-12-23"
+ },
+ "cls-110UL7ZLW-PNd3mNEAMiCM1Su1Y6Ebg-p-2026-12-21T18:06:22.289Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
+ },
+ "ocr-falha-2026-12-231y4r2haB3pmtQK_txhL9hiQJbGT-PD9CJ": {
+  "dia": "2026-12-23"
+ },
+ "cls-1y4r2haB3pmtQK_txhL9hiQJbGT-PD9CJ-2026-12-21T18:06:42.142Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-23"
  }
 }
