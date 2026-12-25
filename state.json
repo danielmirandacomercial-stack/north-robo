@@ -3,158 +3,6 @@
   "dia": "2026-12-24",
   "n": 35
  },
- "cls-1hHctidR_GKWKTWZPAuVizaOEgsRXWj62-2026-12-21T10:52:52.819Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": 0,
-  "dia": "2026-12-21"
- },
- "cls-1VpA_DzKnXNM_yokevnvOHzRFCpyjPuHh-2026-12-21T10:53:29.027Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": 0,
-  "dia": "2026-12-21"
- },
- "cls-1uscSjlKKSlwRE6AV3CI4Dduh9p4p-7zs-2026-12-21T10:53:54.734Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   12,
-   30
-  ],
-  "nome": "SD LELLLE THE START",
-  "dia": "2026-12-21"
- },
- "cls-1MqJXtC_Bha5AQnK7dwWVXpdSl-XxJX62-2026-12-21T10:54:16.809Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   14,
-   30
-  ],
-  "nome": "SD LELLLE 90 CLASSIC",
-  "dia": "2026-12-21"
- },
- "cls-1AWQlC7pdR-V9Yxvf4JT1kVG-RsgNhbFW-2026-12-21T10:55:56.065Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   16,
-   30
-  ],
-  "nome": "SD LELILE THE NIGHT",
-  "dia": "2026-12-21"
- },
- "cls-1GRNOXywntTwdHSYLHXB1aJz6DXzcycz2-2026-12-21T10:56:13.746Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   17,
-   5
-  ],
-  "nome": "SD LELILE HIGH ROLLER",
-  "dia": "2026-12-21"
- },
- "cls-1DGJleEq8b-n2tqiuOgjIMcve1UWedht_-2026-12-21T10:56:28.054Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   17,
-   5
-  ],
-  "nome": "SD LELILE MINI HIGH ROLLER",
-  "dia": "2026-12-21"
- },
- "cls-1QLM67msPHTt2WIn_swEgroaOSmbUTX6j-2026-12-21T10:56:49.988Z": {
-  "tipo": "sat",
-  "dh": [
-   21,
-   12,
-   18,
-   5
-  ],
-  "nome": "SD LELLLE THE LOW",
-  "dia": "2026-12-21"
- },
- "cls-1DBAkL-UpGeWvvh6y4B8vf6gFec5NKq2a-2026-12-21T10:57:06.956Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   15,
-   5
-  ],
-  "nome": "1HE SIAKIF IPKO",
-  "dia": "2026-12-21"
- },
- "cls-1Agcr6hN9XLLZCYDnwYiMoiK7C8I39Wh2-2026-12-21T10:57:24.962Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   17,
-   0
-  ],
-  "nome": "CLASSI",
-  "dia": "2026-12-21"
- },
- "cls-14Xicvl9R2p-_z3POvjiBT8e9zf5L3n2w-2026-12-21T10:57:39.622Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   19,
-   0
-  ],
-  "nome": "THE NIGH I IPKO",
-  "dia": "2026-12-21"
- },
- "cls-1WIb4jbdGuPXuyPLYy7qApHMaVB8YZ_ym-2026-12-21T10:57:55.639Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   20,
-   0
-  ],
-  "nome": "IVIINI HIGH KOLLEK IPKO",
-  "dia": "2026-12-21"
- },
- "cls-1nclxn48UZWQkkHvga90YO1EIaUEkwiJ3-2026-12-21T10:58:12.411Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   20,
-   0
-  ],
-  "nome": "",
-  "dia": "2026-12-21"
- },
- "cls-11e6gcH6lN2ZWJ6mcv9RCRa65-niWrgtj-2026-12-21T10:58:33.401Z": {
-  "tipo": "torneio",
-  "dh": [
-   21,
-   12,
-   21,
-   5
-  ],
-  "nome": "HE LUVV IPKO",
-  "dia": "2026-12-21"
- },
- "grade-2026-12-21-1hHctidR_GKWKTWZPAuVizaOEgsRXWj62-2026-12-21T10:52:52.819Z": {
-  "dia": "2026-12-21"
- },
- "grade-2026-12-21-1VpA_DzKnXNM_yokevnvOHzRFCpyjPuHh-2026-12-21T10:53:29.027Z": {
-  "dia": "2026-12-21"
- },
  "cls-1CWE1qBGPdYTYjkAvpZ3kopZmQ1SYK1Yo-2026-12-21T17:43:03.778Z": {
   "tipo": "grade",
   "dh": null,
@@ -583,5 +431,146 @@
  },
  "grade-2026-12-24-1QkLoVouDGSb_cRSB_Q7M2TklMU0pwegU-2026-12-23T20:25:42.356Z": {
   "dia": "2026-12-24"
+ },
+ "ocr-falha-2026-12-2517PNHpLyVsKUQPNdpmbJG7v24FG01aNQP": {
+  "dia": "2026-12-25"
+ },
+ "cls-17PNHpLyVsKUQPNdpmbJG7v24FG01aNQP-2026-12-24T11:37:24.466Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "cls-1ieWBE1r3dtI24kR-zs9eRkTEcocE7LIT-2026-12-24T11:37:41.517Z": {
+  "tipo": "sat",
+  "dh": [
+   25,
+   2,
+   14,
+   30
+  ],
+  "nome": "SD LELLLE 90 CLASSIC",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251nzprkzuS5fKgrvKSPzbh6ythJ7cCq_f9": {
+  "dia": "2026-12-25"
+ },
+ "cls-1nzprkzuS5fKgrvKSPzbh6ythJ7cCq_f9-2026-12-24T11:38:02.656Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "cls-1J28rr3d9384R_ttB2WT_F7SGMJBbMNSo-2026-12-24T11:39:57.145Z": {
+  "tipo": "torneio",
+  "dh": [
+   25,
+   2,
+   16,
+   0
+  ],
+  "nome": "UNIUN FRIVIE IRISTMAS FREERO",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251KMVaF7G0BelMCTo89ygqXxLOnEWCT0nn": {
+  "dia": "2026-12-25"
+ },
+ "cls-1KMVaF7G0BelMCTo89ygqXxLOnEWCT0nn-2026-12-24T11:40:19.061Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251an7euXhuVcUqt3sEOqxRZx-avgfe-yam": {
+  "dia": "2026-12-25"
+ },
+ "cls-1an7euXhuVcUqt3sEOqxRZx-avgfe-yam-2026-12-24T11:42:35.258Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251jw6XrlQLrJKkmLmVLHm7I_axN2pMwcBI": {
+  "dia": "2026-12-25"
+ },
+ "cls-1jw6XrlQLrJKkmLmVLHm7I_axN2pMwcBI-2026-12-24T11:43:01.918Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251DxjzTZQpJH1YDbfB4OPyOfQWDyFzIPWy": {
+  "dia": "2026-12-25"
+ },
+ "cls-1DxjzTZQpJH1YDbfB4OPyOfQWDyFzIPWy-2026-12-24T11:43:25.331Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "cls-1e4RQPczeTTPOcLA1OklHIqrDFJ5-Hq9j-2026-12-24T11:44:06.093Z": {
+  "tipo": "sat",
+  "dh": [
+   25,
+   2,
+   18,
+   5
+  ],
+  "nome": "SD LELLLE THE LOW",
+  "dia": "2026-12-25"
+ },
+ "cls-1Ir_6lg1KIArFX5I4xcne8JG8QzAUb3q_-2026-12-24T11:45:17.280Z": {
+  "tipo": "torneio",
+  "dh": [
+   25,
+   2,
+   19,
+   0
+  ],
+  "nome": "PFHIE AWIGH FT",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-2510n9kzB-p3ociRDv99IHACX61s6WdQoN7": {
+  "dia": "2026-12-25"
+ },
+ "cls-10n9kzB-p3ociRDv99IHACX61s6WdQoN7-2026-12-24T11:46:45.026Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "cls-1XvWOXODbC4YkvtcF3ffF1vUHIACP_lkY-2026-12-24T11:48:28.478Z": {
+  "tipo": "torneio",
+  "dh": [
+   25,
+   2,
+   20,
+   5
+  ],
+  "nome": "HIGH ROVM I FP",
+  "dia": "2026-12-25"
+ },
+ "ocr-falha-2026-12-251rTaQWjwEe5_rRQj7F0QAmFlyPlQ5JTiL": {
+  "dia": "2026-12-25"
+ },
+ "cls-1rTaQWjwEe5_rRQj7F0QAmFlyPlQ5JTiL-2026-12-24T11:48:46.798Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-25"
+ },
+ "cls-1zCPfbudlF_55ILUzykmx1k-95piUrMqe-2026-12-24T11:53:10.869Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-25"
+ },
+ "cls-1yXOSh7kXfNtFbHkE7a6gFgDN7kyaQnJh-2026-12-24T12:10:31.581Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-25"
  }
 }
