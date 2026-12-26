@@ -1,7 +1,7 @@
 {
  "_rot": {
-  "dia": "2026-12-24",
-  "n": 35
+  "dia": "2026-12-26",
+  "n": 37
  },
  "cls-15G5olE32trkssilbJtLIwUHznBL001W6-2026-12-21T18:01:42.372Z": {
   "tipo": "grade",
@@ -432,5 +432,36 @@
  },
  "grade-atrasada-2026-12-25": {
   "dia": "2026-12-25"
+ },
+ "cls-1QXEsHY64wM0JQOZ2eNtUhJumZOn-3Aih-2026-12-26T11:23:22.554Z": {
+  "tipo": "sat",
+  "dh": [
+   26,
+   12,
+   19,
+   5
+  ],
+  "nome": "SAT MAIN EVENT HIGH RAI 1 FR",
+  "dia": "2026-12-26"
+ },
+ "cls-1o82MQjSt1J4JPfGjY5LsZSG6kXKcRDQ9-2026-12-26T11:23:39.831Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-26"
+ },
+ "cls-1IpRlvN34RgqtCmMA-CVRNQpxVAWVi0Kp-2026-12-26T11:23:40.043Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-26"
+ },
+ "grade-2026-12-26-1o82MQjSt1J4JPfGjY5LsZSG6kXKcRDQ9-2026-12-26T11:23:39.831Z": {
+  "dia": "2026-12-26"
+ },
+ "grade-2026-12-26-1IpRlvN34RgqtCmMA-CVRNQpxVAWVi0Kp-2026-12-26T11:23:40.043Z": {
+  "dia": "2026-12-26"
  }
 }
