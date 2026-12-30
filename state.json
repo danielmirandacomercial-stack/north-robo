@@ -3,37 +3,6 @@
   "dia": "2026-12-28",
   "n": 41
  },
- "cls-1QXEsHY64wM0JQOZ2eNtUhJumZOn-3Aih-2026-12-26T11:23:22.554Z": {
-  "tipo": "sat",
-  "dh": [
-   26,
-   12,
-   19,
-   5
-  ],
-  "nome": "SAT MAIN EVENT HIGH RAI 1 FR",
-  "dia": "2026-12-26"
- },
- "cls-1o82MQjSt1J4JPfGjY5LsZSG6kXKcRDQ9-2026-12-26T11:23:39.831Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": null,
-  "dia": "2026-12-26"
- },
- "cls-1IpRlvN34RgqtCmMA-CVRNQpxVAWVi0Kp-2026-12-26T11:23:40.043Z": {
-  "tipo": "grade",
-  "dh": null,
-  "nome": "",
-  "wd": null,
-  "dia": "2026-12-26"
- },
- "grade-2026-12-26-1o82MQjSt1J4JPfGjY5LsZSG6kXKcRDQ9-2026-12-26T11:23:39.831Z": {
-  "dia": "2026-12-26"
- },
- "grade-2026-12-26-1IpRlvN34RgqtCmMA-CVRNQpxVAWVi0Kp-2026-12-26T11:23:40.043Z": {
-  "dia": "2026-12-26"
- },
  "cls-1JlZpZx81FJkbqILOL2oqSqI-ocw2Xpyf-2026-12-26T13:18:31.175Z": {
   "tipo": "grade",
   "dh": null,
@@ -267,5 +236,149 @@
  },
  "grade-atrasada-2026-12-29": {
   "dia": "2026-12-29"
+ },
+ "cls-1ZXc8F0IxPWe7h3qn6HWc6RYoU6Z9mifd-2026-12-28T14:16:03.316Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-30"
+ },
+ "cls-1rymed5K1k9i5ce1xHjZEEiEPM9gDIVaS-2026-12-28T14:16:32.609Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   2,
+   30
+  ],
+  "nome": "SD LELLLE THE START",
+  "dia": "2026-12-30"
+ },
+ "cls-1vAilXiLv5j06pm8-cbFg5RvZLkhh9RNb-2026-12-28T14:18:57.146Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   14,
+   30
+  ],
+  "nome": "SD LELLLE 90 CLASSIC",
+  "dia": "2026-12-30"
+ },
+ "cls-1TMqgEtTvzjKNzuVkF4TuQREHxy-Yk5KG-2026-12-28T14:19:45.642Z": {
+  "tipo": "torneio",
+  "dh": [
+   30,
+   12,
+   15,
+   5
+  ],
+  "nome": "HE SIAKIF IPKO",
+  "dia": "2026-12-30"
+ },
+ "cls-1iTnef-gndvKM670zdVMLBybLb_ZQDBrN-2026-12-28T14:20:05.832Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   16,
+   30
+  ],
+  "nome": "SD LELILE THE NIGHT",
+  "dia": "2026-12-30"
+ },
+ "cls-1uTVEn-DYADbi5BwG-YOeiWHaGlYzkDHq-2026-12-28T14:20:21.564Z": {
+  "tipo": "torneio",
+  "dh": [
+   30,
+   2,
+   17,
+   0
+  ],
+  "nome": "CLASSI",
+  "dia": "2026-12-30"
+ },
+ "cls-1YzLZj7hxQ510xSEn5tPzxQ8GFBa-y5ji-2026-12-28T14:20:36.908Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   17,
+   5
+  ],
+  "nome": "SD LELILE IIGH ROLLER LIGH",
+  "dia": "2026-12-30"
+ },
+ "cls-1cuNsNU9qx9uoN6jZraR5AQCroKdji06U-2026-12-28T14:20:54.078Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   17,
+   5
+  ],
+  "nome": "SD LELILE MINI HIGH ROLLER",
+  "dia": "2026-12-30"
+ },
+ "cls-1jrqokKiC04o6T3gKxOQOXVZZi_M-04kT-2026-12-28T14:21:14.778Z": {
+  "tipo": "sat",
+  "dh": [
+   30,
+   2,
+   18,
+   5
+  ],
+  "nome": "SD LELLLE THE LOW",
+  "dia": "2026-12-30"
+ },
+ "cls-1BM6ERx2Pf3WJ3Wk6Kw_UE3eWyI_VnhJS-2026-12-28T14:21:34.129Z": {
+  "tipo": "torneio",
+  "dh": [
+   30,
+   2,
+   19,
+   0
+  ],
+  "nome": "THE NIGH I IPKO",
+  "dia": "2026-12-30"
+ },
+ "cls-1-t_gCoLduY-sa8MXBoP1755n6n8eY77m-2026-12-28T14:22:02.023Z": {
+  "tipo": "torneio",
+  "dh": [
+   30,
+   2,
+   20,
+   5
+  ],
+  "nome": "IVIINI HIGH KOLLEK IPKO",
+  "dia": "2026-12-30"
+ },
+ "cls-1nLLaWUhsckRm3xmvlNcKMQ1CWsRvEayN-2026-12-28T14:23:48.879Z": {
+  "tipo": "torneio",
+  "dh": [
+   30,
+   2,
+   21,
+   5
+  ],
+  "nome": "HE LUVV IPKO",
+  "dia": "2026-12-30"
+ },
+ "ocr-falha-2026-12-3017Z4rKfgpcuIwgVnoyLKTyhby25wxdOyS": {
+  "dia": "2026-12-30"
+ },
+ "cls-17Z4rKfgpcuIwgVnoyLKTyhby25wxdOyS-2026-12-28T14:25:20.085Z": {
+  "tipo": "outro",
+  "dh": null,
+  "nome": "",
+  "dia": "2026-12-30"
+ },
+ "cls-18QoaHVhpabzsQEyJXC3drrAeojT0eyGk-2026-12-28T17:38:09.033Z": {
+  "tipo": "grade",
+  "dh": null,
+  "nome": "",
+  "wd": null,
+  "dia": "2026-12-30"
  }
 }
